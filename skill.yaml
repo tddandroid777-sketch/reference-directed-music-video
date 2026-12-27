@@ -1,0 +1,5 @@
+name: "reference_directed_music_video"
+title: "Reference-Directed Music Video"
+description: "Direct an AI music video from a reference video or link plus a script, mimicking camera moves, actions, and visual style shot by shot; use whenever the user gives a reference clip, YouTube link, lyrics, or script for a music video."
+category: "Creative projects"
+include_in_prompt: true
